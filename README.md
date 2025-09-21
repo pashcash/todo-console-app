@@ -2,18 +2,16 @@
 
 ## 📌 Description
 
-A simple **console-based ToDo application** for task management.\
-This project was built as a **pet project** to practice **Java Core**
-and JSON handling with **Jackson**.
+A simple **console-based ToDo application** for task management.
 
 ------------------------------------------------------------------------
 
 ## ⚙️ Features
 
--   ➕ Add a new task (title, description, due date)\
--   ❌ Delete a task\
+-   ➕ Add a new task (title, description, due date)
+-   ❌ Delete a task
 -   ✅ Mark a task as completed\
--   📋 View all tasks\
+-   📋 View all tasks
 -   🔍 Filter tasks:
     -   All
     -   Active
